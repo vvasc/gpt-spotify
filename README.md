@@ -32,6 +32,11 @@ Public playlist + open it after creation:
 
 - `npm run playlist -- --prompt "upbeat brazilian funk for the gym" --public --open`
 
+Auto-replace missing tracks (retries GPT with stricter Spotify constraints):
+
+- `npm run playlist -- --prompt "late-night synthwave, moody, driving" --auto-replace`
+- `npm run playlist -- --prompt "late-night synthwave, moody, driving" --auto-replace --auto-replace-retries 3`
+
 Generate tracks only (no Spotify calls):
 
 - `npm run playlist -- --prompt "sad indie for rainy days" --dry-run`
